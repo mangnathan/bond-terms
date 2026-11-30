@@ -1,0 +1,47 @@
+{
+  "collecte": {
+    "date": "2026-11-30",
+    "firds": "2026-11-28",
+    "obligations_suivies": 842,
+    "documents_registre": 507,
+    "nouveaux_documents": 3,
+    "documents_lus": 3,
+    "erreurs_lecture": 0,
+    "rattachements_errones": 0,
+    "produits_structures": 0,
+    "documents_extraits": 3,
+    "documents_en_repli": 0,
+    "replis_par_raison": {},
+    "arret_quota": false
+  },
+  "indicateurs": {
+    "collecte-2026-11-30": {
+      "documents": 3,
+      "part_en_revue": 0.0,
+      "part_valeurs_refusees": 0.0,
+      "part_documents_avec_exception": 0.3333,
+      "documents_en_repli": 0
+    }
+  },
+  "surveillance": {
+    "fenetre": [
+      "2026-11-30",
+      "2026-11-23",
+      "2026-11-16",
+      "2026-11-11"
+    ],
+    "documents": 10,
+    "jugee": false,
+    "parts": {
+      "part_en_revue": 0.2,
+      "part_valeurs_refusees": 0.0225,
+      "part_documents_avec_exception": 0.4
+    },
+    "seuils": {
+      "part_en_revue": 0.3,
+      "part_valeurs_refusees": 0.1,
+      "part_documents_avec_exception": 0.4
+    },
+    "alertes": []
+  }
+}
